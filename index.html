@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentin 💖</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe6f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 15px;
+        }
+
+        h1 {
+            margin: 20px 0;
+            color: #e60073;
+        }
+
+        .buttons {
+            margin-top: 20px;
+            position: relative;
+            height: 60px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        #yes {
+            background-color: #ff4d88;
+            color: white;
+        }
+
+        #no {
+            background-color: #ccc;
+            position: absolute;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 24px;
+            color: #e60073;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- IDE TEDD A KÉPET -->
+        <img src="kep.jpg" alt="Mi ketten 💕">
+
+        <h1>Leszel a Valentinem? 💖</h1>
+
+        <div class="buttons">
+            <button id="yes">Igen</button>
+            <button id="no">Nem</button>
+        </div>
+
+        <div id="result">Szeretlek ❤️</div>
+    </div>
+
+    <script>
+        const noButton = document.getElementById("no");
+        const yesButton = document.getElementById("yes");
+        const result = document.getElementById("result");
+
+        noButton.addEventListener("mouseover", () => {
+            const x = Math.random() * 200;
+            const y = Math.random() * 40;
+
+            noButton.style.left = x + "px";
+            noButton.style.top = y + "px";
+        });
+
+        yesButton.addEventListener("click", () => {
+            result.style.display = "block";
+        });
+    </script>
+</body>
+</html>
